@@ -1,0 +1,119 @@
+
+.error-text{
+  color: red;
+  font-size: 12px;
+}
+
+.custom-card{
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.c-img-preview {
+  height: 100px;
+  width: 140px;
+  display: none;
+  object-fit: contain;
+  margin: 8px 0;
+  background: #e6e9f0;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.c-input:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  border: 1px solid black !important;
+}
+
+.bg-icard {
+  background: #e6e9f0;
+}
+
+/* email not verified box */
+.popup-bg{
+  background: rgba(249, 158, 5,0.2);
+  box-shadow: 0 4px 8px 0 rgba(171, 110, 3, 0.7), 0 6px 20px 0 rgba(246, 219, 172, 0.19);
+}
+
+.color-done {
+  color: green;
+}
+
+.color-pending {
+  color: #e57373;
+}
+
+.color-gray {
+  color: gray;
+}
+
+.c-tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.c-tooltip .c-tooltip-text {
+  visibility: hidden;
+  width: 100px;
+  background-color: lightgray;
+  color: black;
+  text-align: center;
+  border-radius: 4px;
+  padding: 5px 2px;
+  position: absolute;
+  z-index: 1;
+  left: 100%;
+  top: -50%;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 12px;
+}
+
+.c-tooltip:hover .c-tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+.direction-alt:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+
+ /* icon with text hover effect */
+ .input-group a {
+  text-decoration: none;
+  border: 1px solid var(--logo-color);
+  cursor: pointer;
+}
+
+.input-group a:hover{
+  background-color: var(--logo-color);
+  transition: 0.3s;
+  color: var(--white-color);
+}
+
+.input-group a .material-symbols-outlined {
+  display: none;
+  opacity: 0;
+  
+}
+
+.input-group a:hover .material-symbols-outlined{
+  display: inline-block;
+  opacity: 1;
+}
+
+.c-pointer{
+}
+.c-pointer:hover {
+  cursor: pointer;
+}
+
+.c-opacity {
+  opacity: 1;
+  transition: 300ms ease-in-out;
+}
+
+.c-opacity img:hover {
+  opacity: 0.7;
+}

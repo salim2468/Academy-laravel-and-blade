@@ -1,0 +1,65 @@
+
+label{
+    margin: 0.1rem 0;
+}
+input{
+    padding: 12px 2px !important;
+    margin:0 0 0.3rem 0 !important;
+}
+.error-text{
+    color: red;
+    font-size: 12px;
+    list-style: none;
+}
+
+.c-primary {
+    color: #F99E05;
+}
+.c-black {
+    color: black;
+}
+.bg-color {
+    background-color: rgba(151, 112, 34, 0.2) !important;
+}
+.bg-white{
+    background-color:#ffff;
+}
+button {
+    background-color: #F99E05 !important;
+    color: black !important;
+}
+button:hover{
+    opacity: 0.9;
+}
+
+/* layout flex */
+.box{
+    flex: 1 1 50%;
+    background-color: #ebaaa7;
+}
+
+.box-20{
+    flex: 1 1 20%;
+}
+
+.h-200 {
+    height: 200px !important;
+}
+
+input:focus-visible {
+    /* border: 1px solid #F99E05 !important; */
+    outline-color: #F99E05;
+}
+
+@media (max-width: 450px) {
+    .box {
+        flex: 1 1 100%; /* Full width for small screens */
+    }
+    .box-20 {
+        flex: 1 1 100%;
+    } 
+    body div {
+        margin-top: 0 !important;
+    }
+ }
+ 

@@ -1,0 +1,140 @@
+/* width */
+
+.width-3 {
+  width: 3% !important;
+}
+.width-5 {
+  width:5% !important;
+}
+.width-8 {
+  width: 8% !important;
+}
+.width-10 {
+  width: 10% !important;
+}
+
+.width-15 {
+  width: 15% !important;
+}
+
+.width-20 {
+  width: 20% !important;
+}
+
+.width-30 {
+  width: 30% !important;
+}
+
+.width-40 {
+  width: 40% !important;
+}
+
+.w-10p {
+  width: 10px !important;
+}
+.w-30p {
+  width: 30px;
+}
+.w-90p {
+  width: 90px;
+}
+.w-200p{
+  width: 200px;
+}
+.w-250p{
+  width: 250px;
+}
+
+/* height */
+.height-20 {
+  height: 20%;
+}
+
+.height-30 {
+  height: 30%;
+}
+
+.h-30p {
+  height: 30px;
+}
+.h-35p {
+  height: 35px;
+}
+.h-45p {
+  height: 45px;
+}
+.h-200p{
+  height: 200px;
+}
+.h-126p {
+  height: 126px;
+}
+
+/* min-width */
+.m-w-200p {
+  min-width: 200px;
+}
+
+.min-w-300p {
+  min-width: 300px;
+}
+
+.m-w-7r {
+  min-width: 7rem;
+}
+
+.m-w-9r {
+  min-width: 9rem;
+}
+
+.m-w-15r {
+  min-width: 15rem;
+}
+
+/* min-height */
+.min-h-200p {
+  min-height: 200px;
+}
+
+/* max-height */
+.max-h-300p {
+  max-height: 300px;
+}
+
+
+
+/* postion */
+.left-1{
+  left: 1rem;
+}
+
+.left-n1 {
+  left: -1rem;
+}
+
+.bottom-n1 {
+  bottom: -1rem;
+}
+
+.top-n1 {
+  top: -1rem;
+}
+.top-2 {
+  top:2rem;
+}
+
+.right-n1 {
+  right: -1rem;
+}
+.right-2{
+  right:2rem;
+}
+
+.m-6r{
+  padding-top: 6rem;
+}
+
+/* margin */
+.margin-t4 {
+  margin-top: 4rem !important;
+}

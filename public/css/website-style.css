@@ -1,0 +1,157 @@
+.color-primary {
+  color: #F99E05;
+}
+.color-light {
+  color: #F8F6F7
+}
+.color-dim {
+  color: rgb(192, 192, 192)
+}
+
+
+/* background color */
+.bg-main {
+  background: #F99E05 !important;
+}
+.bg-color {
+  background: #F8F6F7;
+}
+.bg-color-light {
+  background: #fff;
+}
+.bg-color-dark {
+  background: #13131F;
+}
+
+.gradient-container {
+  background-image: linear-gradient( 180deg, #F99E05 12%, #fff 90%);
+}
+
+/* layout flex */
+.box{
+  flex: 1 1 50%;
+}
+.box-5 {
+  flex: 1 1 5%;
+}
+.box-10 {
+  flex: 1 1 10%;
+}
+.box-25 {
+  flex: 1 1 25%;
+}
+
+@media (max-width: 450px) {
+  .box {
+    flex: 1 1 100%; /* Full width for small screens */
+  }
+  .box-10 {
+    flex: 1 1 100%;
+  }
+  .index-title {
+    margin-top: 5rem !important; 
+    margin-bottom: 6rem !important; 
+  }
+}
+
+
+/* background circle desing */
+.circle {
+  background: #F99E05;
+  opacity: 0.2;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  z-index: -1
+}
+.circle-sm {
+  background: #F99E05;
+  opacity: 0.2;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  z-index: -1
+}
+.circle-top-position {
+  position: absolute;
+  left: 1rem;
+}
+.circle-bottom-position {
+  position: absolute;
+  right: 18%;
+  bottom: 1rem;
+}
+.circle-mid-position {
+  position: absolute;
+  right: 50%;
+  bottom: 50%;
+}
+
+
+/* others */
+.index-img {
+  width: 32%;
+  height: 400px;
+  object-fit: cover;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+}
+.social-media-icon {
+  width: 25px;
+  height: 25px;
+  margin: 3px 5px;
+}
+.logo-container {
+  border-bottom:5px solid #F99E05;
+  background: #fff;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 1.5rem;
+}
+.highlights-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  padding:0 2rem;
+
+}
+.highlights-card{
+  width: 210px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  margin: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+.card-title {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+
+td a {
+  text-decoration: none;
+  color: #F8F6F7;
+}
+
+
+/* pagination */
+.pagination-container{
+  display: flex;
+  justify-content: center;
+}
+
+.pagination li a{
+  color: black
+}
+
+.pagination .active .page-link {
+      background-color: #F99E05; 
+      border: 1px solid #F99E05;
+}
